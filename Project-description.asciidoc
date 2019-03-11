@@ -1,4 +1,4 @@
-Self Supervised Learning: Fashionset Classification
+*Self Supervised Learning: Fashionset Classification*
 
 *Team members*
 
@@ -10,4 +10,4 @@ Self Supervised Learning: Fashionset Classification
 *Project description*
 
 - Dataset: http://mmlab.ie.cuhk.edu.hk/projects/DeepFashion.html
-- Task: Classification of different fashion items (with bounding boxes, landmarks)
+- Task: Classification of different fashion items (bounding boxes, landmarks) with Self Supervised Learning
