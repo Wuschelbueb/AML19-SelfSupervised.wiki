@@ -1,7 +1,6 @@
 Self Supervised Learning: Fashionset Classification
 
-+++Team members+++
-
+*Team members*
 - Ramona Beck
 - David Berger
 - Gwenael Gendre
