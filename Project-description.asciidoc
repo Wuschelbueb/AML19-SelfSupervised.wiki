@@ -1,3 +1,6 @@
+[NOTE]
+====
+
 Self Supervised Learning: Fashionset Classification
 
 Team members
@@ -11,3 +14,5 @@ Project description
 
 - Dataset: http://mmlab.ie.cuhk.edu.hk/projects/DeepFashion.html
 - Task: Classification of different fashion items (with bounding boxes, landmarks)
+
+====
